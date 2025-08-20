@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dharun S | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+    }
+  </style>
+</head>
+<body class="text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed w-full top-0 left-0 z-50 glass shadow-md">
+    <nav class="container mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-yellow-400">Dharun's Portfolio</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#about" class="hover:text-yellow-400 transition">About</a></li>
+        <li><a href="#education" class="hover:text-yellow-400 transition">Education</a></li>
+        <li><a href="#projects" class="hover:text-yellow-400 transition">Projects</a></li>
+        <li><a href="#skills" class="hover:text-yellow-400 transition">Skills</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400 transition">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center relative overflow-hidden">
+    <!-- <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80" -->
+         <!-- class="absolute top-0 left-0 w-full h-full object-cover opacity-40" alt="Background"> -->
+    <div class="relative z-10">
+      <!-- Profile Photo Updated -->
+       <center>
+      <img src="dharun_photo.jpg" alt="Profile" class="rounded-full border-4 border-yellow-400 mb-6 shadow-xl w-48 h-48 object-cover ">
+      </center>
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm <span class="text-yellow-400">Dharun S</span></h2>
+      <p class="text-lg md:text-2xl mb-6">ECE Student | Embedded Systems | IoT | Web Developer</p>
+      <a href="#projects" class="bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition transform hover:scale-110">Explore My Work</a>
+    </div>
+  </section>
+
+  <!-- About -->
+    <style>
+  body {
+    background: url("bck.avif") no-repeat center center fixed;
+    background-size: cover;
+  }
+</style>
+
+  <section id="about" class="container mx-auto py-20 px-6 glass rounded-2xl" data-aos="fade-up">
+    <h3 class="text-3xl font-bold mb-6 text-center text-yellow-300">About Me</h3>
+    <p class="text-center max-w-2xl mx-auto leading-relaxed">
+      Energetic and detail-oriented Electronics and Communication Engineering student passionate about
+      embedded systems, IoT, and web development. Looking for an opportunity to contribute technical and 
+      analytical skills to real-world projects in a growth-oriented organization.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="container mx-auto py-20 px-6" data-aos="fade-right">
+    <h3 class="text-3xl font-bold mb-10 text-center text-yellow-300">Education</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="glass p-6 rounded-xl shadow-lg hover:scale-105 transition">
+        <h4 class="text-xl font-semibold">B.E. ECE</h4>
+        <p>P.S.R Engineering College, Sivakasi (2022-2026) | CGPA: 6.42</p>
+      </div>
+      <div class="glass p-6 rounded-xl shadow-lg hover:scale-105 transition">
+        <h4 class="text-xl font-semibold">HSC</h4>
+        <p>Lakshmi Srinivasa Matric Hr. Sec. School, Tuticorin (2021-2022) | 54.2%</p>
+      </div>
+      <div class="glass p-6 rounded-xl shadow-lg hover:scale-105 transition">
+        <h4 class="text-xl font-semibold">SSLC</h4>
+        <p>Lakshmi Srinivasa Matric Hr. Sec. School, Tuticorin (2019-2020) | 54.8%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container mx-auto py-20 px-6" data-aos="fade-up">
+    <h3 class="text-3xl font-bold mb-10 text-center text-yellow-300">Projects</h3>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="glass p-6 rounded-xl shadow-lg hover:scale-105 transition">
+        <img src="farm safeguard.jpg" alt="IoT Project" class="rounded-lg mb-4">
+        <h4 class="text-xl font-semibold mb-2">IoT-Based Animal Detection System</h4>
+        <p>Developed a real-time system using MobileNet SSD for wild animal detection on farm boundaries. Integrated GSM module for SMS alerts.</p>
+        <p class="text-sm text-yellow-200 mt-2">Tech: Raspberry Pi, Python, OpenCV, IoT, GSM</p>
+      </div>
+      <div class="glass p-6 rounded-xl shadow-lg hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=800&q=80" alt="Web Project" class="rounded-lg mb-4">
+        <h4 class="text-xl font-semibold mb-2">Web Development Internship</h4>
+        <p>Created 2 responsive web pages using HTML, CSS, JavaScript during internship at Bluon Tech.</p>
+        <p class="text-sm text-yellow-200 mt-2">Tech: HTML, CSS, JavaScript</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="container mx-auto py-20 px-6" data-aos="fade-left">
+    <h3 class="text-3xl font-bold mb-10 text-center text-yellow-300">Skills</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      <div class="glass p-6 rounded-lg shadow-md hover:scale-110 transition">C</div>
+      <div class="glass p-6 rounded-lg shadow-md hover:scale-110 transition">C++</div>
+      <div class="glass p-6 rounded-lg shadow-md hover:scale-110 transition">Python</div>
+      <div class="glass p-6 rounded-lg shadow-md hover:scale-110 transition">Web Development</div>
+    </div>
+
+    <!-- Button to Certificates -->
+    <div class="text-center mt-10">
+      <a href="certificates.pdf" target="_blank" 
+         class="bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition transform hover:scale-110">
+         View My Certificates
+      </a>
+    </div>
+  </section>
+
+    <!-- Contact -->
+  <section id="contact" class="container mx-auto py-20 px-6 glass rounded-2xl" data-aos="zoom-in">
+    <h3 class="text-3xl font-bold mb-6 text-center text-yellow-300">Contact Me</h3>
+    <div class="text-center space-y-3">
+      <p>📞 <a href="tel:+917695858403" class="text-yellow-400 hover:underline">+91 7695858403</a></p>
+      <p>📧 <a href="mailto:sdharundharun00@gmail.com" class="text-yellow-400 hover:underline">sdharundharun00@gmail.com</a></p>
+      <p>🔗 <a href="https://linkedin.com/in/dharuns0538s1323" target="_blank" class="text-yellow-400 hover:underline">linkedin.com/in/dharuns0538s1323</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-gray-300 py-6">
+    <p>&copy; 2025 Dharun S. All rights reserved.</p>
+    
+    <!-- Download Button moved below -->
+    <div class="mt-4">
+      <a href="Dharun_Modified_Resume .pdf" download 
+         class="bg-yellow-400 text-gray-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition transform hover:scale-110">
+         Download Resume
+      </a>
+    </div>
+  </footer>
+
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({ duration: 1200, once: true });</script>
+</body>
+</html>
